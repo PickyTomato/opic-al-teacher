@@ -142,6 +142,10 @@ td:first-child{font-weight:700}
 .fb th{color:#555b68}
 .fb td:first-child{font-weight:700}
 .fb code{background:#eef1fb;color:#14161c}
+.fb details.ans{background:#f6f7fb;border:1px solid #e3e6ee;border-radius:12px;margin:14px 0 0;padding:0 14px 10px}
+.fb details.ans summary{color:#2340d6;padding:10px 0;min-height:0;font-size:14px}
+.fb details.ans summary::after{color:#2340d6}
+.fb .anote{font-size:13px;color:#555b68;margin:0 0 6px;padding:0}
 .mk{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--sub);margin:4px 0 0}
 /* faq */
 details{border:1px solid var(--line);border-radius:14px;background:var(--bg);margin-bottom:10px}
@@ -235,10 +239,18 @@ footer b{color:#fff}
             <div class="ln">So I want to go again. Yeah.</div>
             <h4>★ 확인할 점</h4>
             <ul>
-              <li>★1 외운 티 "Actually, traveling is…" 두 문장만 앞뒤 문장과 수준이 확 다릅니다. 이 문장들이 강릉 이야기인지, 질문(왜 특별한가)에 답하는 내용이 있는지 확인해 보세요.</li>
-              <li>★2 쉬운 구조 강릉을 묘사하는 문장이 대부분 짧은 단문에 and/so로만 이어집니다. 장소 정보를 한 문장에 붙일 수 있는 곳(where/which 같은 관계절)을 찾아 보세요.</li>
-              <li>★3 관사·수 관사와 단수·복수를 확인하세요. 한 답변에서 3번 나왔습니다(반복).</li>
+              <li>★1 외운 티: "Actually, traveling is…" 두 문장만 앞뒤 문장과 수준이 확 다릅니다. 이 문장들이 강릉 이야기인지, 질문(왜 특별한가)에 답하는 내용이 있는지 확인해 보세요.</li>
+              <li>★2 쉬운 구조: 강릉을 묘사하는 문장이 대부분 짧은 단문에 and/so로만 이어집니다. 장소 정보를 한 문장에 붙일 수 있는 곳(where/which 같은 관계절)을 찾아 보세요.</li>
+              <li>★3 관사·수: 관사와 단수·복수를 확인하세요. 한 답변에서 3번 나왔습니다(반복).</li>
             </ul>
+            <details class="ans"><summary><code>정답</code>을 입력하면 공개되는 내용</summary>
+              <p class="anote">힌트 단계에서는 틀린 부분을 지우고 오류 이름만 보여 줍니다. 그래서 위 첨삭본은 "It's of Korea"처럼 읽히지만, 실제 고칠 곳은 아래와 같습니다.</p>
+              <div class="ln">★3 <del>in east side</del> → <ins>on the east side</ins>: It's on the east side of Korea. (전치사 in → on, 관사 the. "on the east coast of Korea"도 자연스럽습니다)</div>
+              <div class="ln">★3 <del>is many cafe</del> → <ins>are many cafes</ins>: There are many cafes near the beach.</div>
+              <div class="ln">★3 <del>cafe</del> → <ins>a cafe</ins>: I usually go to a cafe and drink coffee.</div>
+              <div class="ln">★1 외운 티: 두 문장을 빼고, 그 자리에 강릉이 특별한 내 이유를 직접 말하세요. 예: What makes Gangneung special to me is that I can relax there and forget about work.</div>
+              <div class="ln">★2 쉬운 구조: 짧은 문장 두 개를 관계절로 묶어 보세요. 예: There's a beach where the sea is very blue and clear.</div>
+            </details>
             <h4>가져갈 표현 2개</h4>
             <ul><li>It's a beach town where the water is so clear that you can see the bottom.</li><li>What makes Gangneung special to me is that I can relax there and forget about work.</li></ul>
           </div>
@@ -275,7 +287,11 @@ footer b{color:#fff}
             <div class="ln">So, <span class="f">um</span>, please check it again.</div>
             <div class="ln">Okay. Thank you.</div>
             <h4>★ 확인할 점</h4>
-            <ul><li>★1 구성 첫 마디를 확인해 보세요. 프런트 직원이 바로 조회할 수 있는 정보(누구의 어떤 예약인지)와, 내가 왜 지금 말을 거는지가 한 번에 들어갔는지 점검하세요. 정답은 <code>다시</code>나 <code>정답</code> 뒤에 공개합니다.</li></ul>
+            <ul><li>★1 구성: 첫 마디를 확인해 보세요. 프런트 직원이 바로 조회할 수 있는 정보(누구의 어떤 예약인지)와, 내가 왜 지금 말을 거는지가 한 번에 들어갔는지 점검하세요. 정답은 <code>다시</code>나 <code>정답</code> 뒤에 공개합니다.</li></ul>
+            <details class="ans"><summary><code>정답</code>을 입력하면 공개되는 내용</summary>
+              <div class="ln">★1 구성: 인사 뒤에 내 이름과 예약 정보를 먼저 말하세요. 예: Hi, my name is Minji Kim. I booked a room for two nights through the hotel app, but you said you can't find my reservation.</div>
+              <p class="anote">예문의 이름과 숙박 일수는 예시입니다. 내 상황에 맞게 바꿔 말하세요.</p>
+            </details>
             <h4>가져갈 표현 2개</h4>
             <ul><li>I'm afraid there seems to be a problem with my reservation.</li><li>Would it be possible to move me to another room at the same rate?</li></ul>
           </div>
