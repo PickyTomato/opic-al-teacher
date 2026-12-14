@@ -194,7 +194,7 @@ footer b{color:#fff}
   <div class="wrap">
     <h2>내 녹음은 이렇게 첨삭됩니다</h2>
     <p class="lead">녹음 파일을 올리면 AI가 필러와 멈춤까지 그대로 받아쓰고, 그 받아쓰기 위에 첨삭합니다. 아래 피드백은 이 프롬프트를 실제로 돌려 나온 결과를 옮긴 것입니다. 예시 답변은 테스트용으로 만든 것이고, 읽기 쉽게 줄만 조금 정리했습니다.</p>
-    <div class="mk"><span><span class="f" style="font-size:12px">um</span> 막힘 필러</span><span><del>틀림</del> → <b style="color:var(--co2)">수정</b></span><span><b style="color:light-dark(#0b7a55,#5fd3a5)">⇧</b> 맞지만 더 좋은 표현</span><span><b style="color:var(--ac2)">★ [A?]</b> 스스로 고쳐 볼 힌트</span></div>
+    <div class="mk"><span><span class="f" style="font-size:12px">um</span> 막힘 필러</span><span><del>틀림</del> → <b style="color:var(--co2)">수정</b></span><span><b style="color:light-dark(#0b7a55,#5fd3a5)">⇧</b> 맞지만 더 좋은 표현</span><span><b style="color:var(--ac2)">★ 관사·수</b> 무엇을 확인할지 알려 주는 힌트</span></div>
     <div class="tabs" role="tablist" aria-label="첨삭 예시">
       <button role="tab" id="te-desc" aria-controls="ex-desc" aria-selected="true">묘사 답변</button>
       <button role="tab" id="te-role" aria-controls="ex-role" aria-selected="false">롤플레이</button>
@@ -221,23 +221,23 @@ footer b{color:#fff}
             <div class="sum">IH · 흔들림 ✕ · 하위 질문 3/3 답함 · 1분 30초 · WPM 약 102 · 필러 13(막힘 13/한국어 0) · 반복/재시작/멈춤 3</div>
             <div class="diag">입장 ○ · 이유 △ · 구체 사례 △ · 시간대 전환 △ · 마무리 △ · 연결어 3종 · 복문 1개(외운 부분)</div>
             <div class="ln"><span class="f">Um</span>, my favorite place is, <span class="f">uh</span>, Gangneung.</div>
-            <div class="ln">It's <span class="star">★3</span> <del>in east side</del> → <span class="h">[A?]</span> of Korea.</div>
-            <div class="ln"><span class="f">Uh</span>, there is a beach, and the sea is very blue and, <span class="f">um</span>, very clear. <span class="star">★2</span> <span class="h">[X?]</span> <span class="up">⇧ The sea is a deep blue and crystal clear.</span></div>
-            <div class="ln">There <span class="star">★3</span> <del>is many cafe</del> → <span class="h">[A?]</span> near the beach, so I, <span class="f">uh</span>, I usually go to <span class="star">★3</span> <del>cafe</del> → <span class="h">[A?]</span> and drink coffee.</div>
+            <div class="ln">It's <span class="star">★3</span> <del>in east side</del> → <span class="h">관사·수</span> of Korea.</div>
+            <div class="ln"><span class="f">Uh</span>, there is a beach, and the sea is very blue and, <span class="f">um</span>, very clear. <span class="star">★2</span> <span class="h">쉬운 구조</span> <span class="up">⇧ The sea is a deep blue and crystal clear.</span></div>
+            <div class="ln">There <span class="star">★3</span> <del>is many cafe</del> → <span class="h">관사·수</span> near the beach, so I, <span class="f">uh</span>, I usually go to <span class="star">★3</span> <del>cafe</del> → <span class="h">관사·수</span> and drink coffee.</div>
             <div class="ln"><span class="f">Um</span>... (pause) The sand is white and, <span class="f">um</span>, wide.</div>
             <div class="ln">[restart] It's — it is about two hours by KTX from Seoul.</div>
             <div class="ln">So it is close, and I like it. <span class="up">⇧ It's an easy getaway from Seoul, which is a big part of why I like it.</span></div>
-            <div class="ln">Actually, traveling is not merely about visiting new places; it's about broadening one's horizons and stepping out of one's comfort zone. <span class="star">★1</span> <span class="h">[M?]</span></div>
-            <div class="ln">Whenever I embark on a journey, I find myself reflecting on what truly matters in life, and that is what makes travel such an invaluable experience for me. <span class="star">★1</span> <span class="h">[M?]</span></div>
-            <div class="ln"><span class="f">Um</span>, so, <span class="f">uh</span>, Gangneung is good. <span class="star">★2</span> <span class="h">[X?]</span></div>
+            <div class="ln">Actually, traveling is not merely about visiting new places; it's about broadening one's horizons and stepping out of one's comfort zone. <span class="star">★1</span> <span class="h">외운 티</span></div>
+            <div class="ln">Whenever I embark on a journey, I find myself reflecting on what truly matters in life, and that is what makes travel such an invaluable experience for me. <span class="star">★1</span> <span class="h">외운 티</span></div>
+            <div class="ln"><span class="f">Um</span>, so, <span class="f">uh</span>, Gangneung is good. <span class="star">★2</span> <span class="h">쉬운 구조</span></div>
             <div class="ln"><span class="f">Um</span>, also the food is good, <span class="f">uh</span>, there is a, <span class="f">um</span>, soft tofu, <span class="f">uh</span>, Chodang tofu.</div>
             <div class="ln">It's very soft and delicious. <span class="up">⇧ It's incredibly soft and absolutely delicious.</span></div>
             <div class="ln">So I want to go again. Yeah.</div>
             <h4>★ 확인할 점</h4>
             <ul>
-              <li>★1 [M?] "Actually, traveling is…" 두 문장만 앞뒤 문장과 수준이 확 다릅니다. 이 문장들이 강릉 이야기인지, 질문(왜 특별한가)에 답하는 내용이 있는지 확인해 보세요.</li>
-              <li>★2 [X?] 강릉을 묘사하는 문장이 대부분 짧은 단문에 and/so로만 이어집니다. 장소 정보를 한 문장에 붙일 수 있는 곳(where/which 같은 관계절)을 찾아 보세요.</li>
-              <li>★3 [A?] 관사와 단수·복수를 확인하세요. 한 답변에서 3번 나왔습니다(반복).</li>
+              <li>★1 외운 티 "Actually, traveling is…" 두 문장만 앞뒤 문장과 수준이 확 다릅니다. 이 문장들이 강릉 이야기인지, 질문(왜 특별한가)에 답하는 내용이 있는지 확인해 보세요.</li>
+              <li>★2 쉬운 구조 강릉을 묘사하는 문장이 대부분 짧은 단문에 and/so로만 이어집니다. 장소 정보를 한 문장에 붙일 수 있는 곳(where/which 같은 관계절)을 찾아 보세요.</li>
+              <li>★3 관사·수 관사와 단수·복수를 확인하세요. 한 답변에서 3번 나왔습니다(반복).</li>
             </ul>
             <h4>가져갈 표현 2개</h4>
             <ul><li>It's a beach town where the water is so clear that you can see the bottom.</li><li>What makes Gangneung special to me is that I can relax there and forget about work.</li></ul>
@@ -262,7 +262,7 @@ footer b{color:#fff}
           <div class="fb">
             <div class="sum">IH · 흔들림 ✕ · 하위 질문 2/2 답함 · 1분 16초 · WPM 약 110 · 필러 13(막힘 13/한국어 0) · 재시작 1/멈춤 1</div>
             <div class="diag">상황 멘트 △ · 공손 표현 △ · 대안 2개</div>
-            <div class="ln"><span class="f">Um</span>, hi. <span class="star">★1</span> <span class="h">[O?]</span></div>
+            <div class="ln"><span class="f">Um</span>, hi. <span class="star">★1</span> <span class="h">구성</span></div>
             <div class="ln"><span class="f">Uh</span>, I have a reservation, but, <span class="f">um</span>, the guy here says there's no reservation? <span class="up">⇧ I have a reservation, but the gentleman at the front desk says there is no record of it.</span></div>
             <div class="ln">So, <span class="f">um</span>, I don't know what happened.</div>
             <div class="ln">I booked on, <span class="f">uh</span>, the app, so it's not my fault, I think.</div>
@@ -275,7 +275,7 @@ footer b{color:#fff}
             <div class="ln">So, <span class="f">um</span>, please check it again.</div>
             <div class="ln">Okay. Thank you.</div>
             <h4>★ 확인할 점</h4>
-            <ul><li>★1 [O?] 첫 마디를 확인해 보세요. 프런트 직원이 바로 조회할 수 있는 정보(누구의 어떤 예약인지)와, 내가 왜 지금 말을 거는지가 한 번에 들어갔는지 점검하세요. 정답은 <code>다시</code>나 <code>정답</code> 뒤에 공개합니다.</li></ul>
+            <ul><li>★1 구성 첫 마디를 확인해 보세요. 프런트 직원이 바로 조회할 수 있는 정보(누구의 어떤 예약인지)와, 내가 왜 지금 말을 거는지가 한 번에 들어갔는지 점검하세요. 정답은 <code>다시</code>나 <code>정답</code> 뒤에 공개합니다.</li></ul>
             <h4>가져갈 표현 2개</h4>
             <ul><li>I'm afraid there seems to be a problem with my reservation.</li><li>Would it be possible to move me to another room at the same rate?</li></ul>
           </div>
@@ -289,7 +289,7 @@ footer b{color:#fff}
         <div class="card">
           <p class="step">1. 첫 답변에서 받은 힌트</p>
           <div class="q">When and where do you usually go jogging? What do you do before and after you jog? Why do you enjoy it?</div>
-          <div class="tr" style="margin-bottom:12px">★1 [O?] 입장을 먼저 밝히고 정리 문장으로 끝냈는지<br>★2 [P?] in weekend / In Sunday morning (반복)<br><span style="color:var(--sub)">첫 답변: 1분 15초 · 101 WPM · 필러 9 · 멈춤 1</span></div>
+          <div class="tr" style="margin-bottom:12px">★1 구성 입장을 먼저 밝히고 정리 문장으로 끝냈는지<br>★2 전치사 in weekend / In Sunday morning (반복)<br><span style="color:var(--sub)">첫 답변: 1분 15초 · 101 WPM · 필러 9 · 멈춤 1</span></div>
           <p class="step">2. <code>다시</code> 입력 후 새 녹음</p>
           <span class="chip">녹음 파일 · 1분 28초</span>
           <div class="tr">Honestly, jogging is the best part of my week, because it's cheap and it really clears my head. I usually jog three times a week. On weekdays I go after work, around eight p.m., and in weekend I go early in the morning, before it gets hot. I jog at the Han River park, which is about ten minutes from my apartment on foot. Before I start, I stretch for five minutes and pick a playlist, usually hip-hop, because the fast beat keeps me going. Then I run about five kilometers. After that, <span class="f">um</span>, I drink a lot of water and walk back home slowly, and sometimes I grab banana milk at the convenience store. In Sunday morning, the park gets really crowded, so I just run more slowly and enjoy the view. So for me, jogging isn't just exercise. It's how I reset after a long week, and I'm planning to run my first ten-K race this spring.</div>
@@ -301,8 +301,8 @@ footer b{color:#fff}
             <div class="sum">2회차 비교 (권장 시간 1분 40초 / 실제 1분 28초)</div>
             <div class="diag">AL · 흔들림 ✕ · 하위 질문 3/3 답함 · 1분 28초 · 108 WPM · 필러 1(막힘 1/한국어 0) · 반복/재시작/멈춤 0/0/0</div>
             <ul>
-              <li>★1 [O] 구성: <b>○</b> 첫 문장에서 "Honestly, jogging is the best part of my week"로 입장을 먼저 밝혔습니다. 끝도 "That's it." 대신 정리 문장으로 맺었고, 미래 계획("I'm planning to run my first ten-K race this spring")까지 붙여 시간대 전환도 생겼습니다.</li>
-              <li>★2 [P] 전치사: <b>✕</b> 못 고쳤습니다. "in weekend"와 "In Sunday morning"이 그대로 반복됐습니다.</li>
+              <li>★1 구성 <b>○</b> 첫 문장에서 "Honestly, jogging is the best part of my week"로 입장을 먼저 밝혔습니다. 끝도 "That's it." 대신 정리 문장으로 맺었고, 미래 계획("I'm planning to run my first ten-K race this spring")까지 붙여 시간대 전환도 생겼습니다.</li>
+              <li>★2 전치사 <b>✕</b> 못 고쳤습니다. "in weekend"와 "In Sunday morning"이 그대로 반복됐습니다.</li>
               <li>WPM 101 → 108. 필러 9 → 1. 멈춤 1 → 0. 흐름이 훨씬 안정됐습니다.</li>
               <li>새로 생긴 실수: 없음. 관계절("which is about ten minutes from my apartment")과 "before it gets hot" 같은 복문도 늘었습니다.</li>
             </ul>
@@ -513,13 +513,14 @@ Survey 기본 정보: 직업 상태 [ ], 거주 형태 [ ]. 비어 있으면 집
 - 원문 ⇧ **업그레이드** : 맞지만 AL에 더 가까운 표현. 말투 수정까지 합쳐 답변 전체에서 3개까지(넘으면 중요한 것만). 원문을 지우지 않는다.
   예: it was very good ⇧ **it was absolutely worth it**
 - ➕ **추가** : 빠진 연결어·시간대 문장. 내가 말하지 않은 사실·의견은 지어내지 않는다(그런 자리는 ★ 힌트로). / `um` 막힘 필러 / ⁽¹⁾ 설명 번호.
-- ★ 등급 가르는 수정(0~3개. 해당 유형의 AL 기준을 이미 채웠으면 "★ 없음". 30~40초 자기소개는 외운 티만 본다). 힌트 단계에서 문법 오류(T·A·P·V·K)는 ★ ~~틀림~~ → [T?],
-  구조 문제(O·X·D·Q·B·M)는 취소선 없이 해당 문장 끝에 ★ [O?]만 붙인다.
+- ★ 등급 가르는 수정(0~3개. 해당 유형의 AL 기준을 이미 채웠으면 "★ 없음". 30~40초 자기소개는 외운 티만 본다). 힌트 단계에서 문법 오류(T·A·P·V·K)는 ★1 ~~틀림~~ → 이름,
+  구조 문제(O·X·D·Q·B·M)는 취소선 없이 해당 문장 끝에 ★1 이름만 붙인다.
+  이름은 그 오류 코드의 한국어 이름(아래 목록)을 그대로 쓰고, 첨삭본과 ★ 설명에 같이 단다. 코드 글자·괄호·물음표는 쓰지 않는다(코드는 실수 노트·리포트에만).
   같은 패턴이 여러 곳에 나오면 하나의 ★ 항목으로 묶고, 위치마다 ★1, ★2처럼 같은 번호를 단다.
   같은 오류 코드로 ★ 항목을 두 개 만들지 않는다.
-- 오류 코드: T 시제 / A 관사·수일치 / P 전치사 / C 연결·문장 구조 / V 어휘 / K 한국어식 표현 /
-  D 디테일 부족 / O 구성(입장·순서·마무리) / Q 하위 질문 누락 / X 회피(쉬운 구조로만 말함) /
-  B 흔들림 / M 외운 티(일부만 수준이 튐. 전체가 관용구로 내용이 비면 D·O).
+- 오류 코드와 한국어 이름: T 시제 / A 관사·수 / P 전치사 / C 연결 / V 어휘 / K 한국어식 /
+  D 디테일 / O 구성(입장·순서·마무리) / Q 빠진 질문 / X 쉬운 구조(회피: 쉬운 구조로만 말함) /
+  B 흔들림 / M 외운 티(일부만 수준이 튐. 전체가 관용구로 내용이 비면 디테일·구성).
 - 자연 필러(Well, / I mean, / Let me think…)는 표시 안 함. 문장마다 줄바꿈.
 - 첨삭본은 받아쓰기 원문 그대로(필러·재시작·멈춤 포함) 두고, 표시한 곳만 바꾼다.
 
@@ -843,7 +844,7 @@ Survey 기본 정보: 직업 상태 [ ], 거주 형태 [ ]. 비어 있으면 집
       <div class="card mode"><h3>모의고사 <small>40~50분</small></h3>
         <ul><li><code>모의고사</code> 입력 → Q1부터 녹음해 올리기</li><li>AI는 "✓ Q1"과 다음 질문만 말합니다. 중간 피드백은 없습니다.</li><li>Q7 뒤에는 실제 시험처럼 난이도 재조정을 묻습니다. AL이 목표라면 "비슷하게"나 "어렵게"를 고르세요.</li><li>Q15 후 종합 리포트: 예상 등급, <b>흔들린 문항 수</b>, 문항별 표, 과거·현재·미래 시간대 사용, 유창성, 반복 약점, 유형 강약, 추천 연습</li><li>자세히 볼 문항만 요청: <code>7번 첨삭</code>, <code>약한 문항 첨삭</code></li><li><b>반드시 새 채팅에서 시작하세요.</b> 음성 파일이 15개 쌓입니다.</li></ul></div>
       <div class="card mode"><h3>유형별 연습 <small>15~30분</small></h3>
-        <ul><li>유형 선택: 묘사, 루틴, 과거 경험, 비교, 롤플레이, 이슈, 자기소개</li><li>주제 선택: 음악, 여행, 운동, 돌발, 랜덤</li><li>모르겠으면 <code>추천</code>: 실수 노트를 보고 약한 유형을 골라줍니다.</li><li><b>첫 피드백에서 ★는 힌트만 나옵니다.</b> <code>[T?]</code>처럼 오류 종류만 보고 스스로 고쳐보세요. 바로 보고 싶으면 <code>정답</code></li><li><b>같은 질문에 3번, 점점 짧게:</b> 2분 → <code>다시</code> 1분 40초 → <code>다시</code> 1분 20초. AI가 ★를 스스로 고쳤는지 알려준 뒤 정답을 공개합니다.</li></ul></div>
+        <ul><li>유형 선택: 묘사, 루틴, 과거 경험, 비교, 롤플레이, 이슈, 자기소개</li><li>주제 선택: 음악, 여행, 운동, 돌발, 랜덤</li><li>모르겠으면 <code>추천</code>: 실수 노트를 보고 약한 유형을 골라줍니다.</li><li><b>첫 피드백에서 ★는 힌트만 나옵니다.</b> <code>시제</code>, <code>관사·수</code>처럼 오류 종류만 보고 스스로 고쳐보세요. 바로 보고 싶으면 <code>정답</code></li><li><b>같은 질문에 3번, 점점 짧게:</b> 2분 → <code>다시</code> 1분 40초 → <code>다시</code> 1분 20초. AI가 ★를 스스로 고쳤는지 알려준 뒤 정답을 공개합니다.</li></ul></div>
       <div class="card mode"><h3>워밍업 <small>3분</small></h3>
         <ul><li>세션 시작 전, 실수 노트의 반복 실수 하나를 노리는 질문 1개</li><li>피드백은 그 실수에 대해서만 3줄</li></ul></div>
       <div class="card mode"><h3>스토리 <small>10분</small></h3>
@@ -869,7 +870,7 @@ Survey 기본 정보: 직업 상태 [ ], 거주 형태 [ ]. 비어 있으면 집
             <tr><td><code>um</code></td><td>줄여야 할 막힘 필러. Well, I mean 같은 자연스러운 필러는 표시하지 않습니다.</td></tr>
             <tr><td>➕ <b>추가</b></td><td>빠진 연결어, 시간대 문장. 내가 하지 않은 말(사실·의견·디테일)은 지어 넣지 않고 ★ 힌트로 묻습니다</td></tr>
             <tr><td>★</td><td>등급을 가르는 핵심 수정 (최대 3개)</td></tr>
-            <tr><td>★ [T?]</td><td>힌트 단계. 오류 종류만 보고 스스로 고치기. 구조 문제는 취소선 없이 문장 끝에 ★ [O?]만 붙습니다.<br>T 시제 · A 관사·수일치 · P 전치사 · C 연결·구조 · V 어휘 · K 한국어식 · D 디테일 부족 · O 구성 · Q 하위 질문 누락 · X 회피(쉬운 구조로만 말함) · B 흔들림 · M 외운 티</td></tr>
+            <tr><td>★ 시제</td><td>힌트 단계. 오류 종류만 보고 스스로 고치기. 구조 문제는 취소선 없이 문장 끝에 ★ 구성처럼 붙습니다.<br>문법: 시제 · 관사·수 · 전치사 · 어휘 · 한국어식<br>구조: 연결 · 디테일 · 구성(입장·순서·마무리) · 빠진 질문 · 쉬운 구조(쉬운 문장으로만 말함) · 흔들림 · 외운 티<br>실수 노트에는 같은 항목이 영문 코드(T 시제, A 관사·수 …)로 기록됩니다.</td></tr>
             <tr><td>⁽¹⁾</td><td>설명 번호. <code>자세히</code>로 전체 설명 보기</td></tr>
             <tr><td>(pause) [restart]</td><td>2초 이상 멈춤 / 말을 고쳐 다시 시작</td></tr>
           </tbody>
