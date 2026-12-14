@@ -1,5 +1,7 @@
 # opic-al-teacher
 
+**📖 사용 설명서 페이지: https://pickytomato.github.io/opic-al-teacher/**
+
 OPIc IH에서 AL로 올라가기 위한 AI 영어 말하기 코치 프롬프트. 휴대폰의 ChatGPT, Claude, Gemini 앱에서 녹음 파일을 올리면 받아쓰기, 첨삭, 유창성 평가를 해 준다.
 
 ## 파일
